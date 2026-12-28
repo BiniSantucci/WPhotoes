@@ -1,0 +1,349 @@
+{
+  "brand": "IL TUO NOME",
+  "home": {
+    "eyebrow": "Fotografia · Portfolio",
+    "title": "Ph Biniam Santucci",
+    "statement": "fotografo sportivo, ritrattista e di eventi",
+    "heroImage": "foto/001-home-copertina.webp",
+    "logo": "foto/002-logo.webp",
+    "offer": "Ti aiuto a raccontare la tua attività, i tuoi spazi e i momenti importanti con immagini curate e coerenti con la tua identità o per la condivisione di materiale di qualità per il tuo business."
+  },
+  "about": {
+    "title": "Dietro l'obiettivo",
+    "photo": "foto/003-foto-bio.webp",
+    "bio": "Sono un fotografo e realizzo scatti per provare a catturare momenti e persone, conil fine di raccontare persone, spazi e momenti quotidiani ricchi di signifcato.\nOgni progetto viene da me curato dall'ideazione alla selezione finale, con un approccio attento e personale. Nel processo il cliente è il vero protagonista a cui mi affianco per rendere per quanto possibili realtà le sue visioni. ",
+    "specializations": [
+      "Ritratti",
+      "Architettura",
+      "Lifestyle",
+      "Reportage"
+    ],
+    "experience": "Sono uno studente di Ingegneria meccanica all'università degli studi di Trieste che non vuole soffocare la sua anima artistica e si impegna a tenerla viva attraversco questo, che inizialmente è nato come un hobbie ma che con il tempo ho visto appassionarmi sempre di più. Ora collaboro con organizzatori di eventi nella provincia di Trieste come il noto DJ Miguel Selekta e per divrsi format rivolti a giovani come Bora Baile e Randagi. nel tempo che riservo a me mi sto concentrando nei primi piani, nella paesaggistica e nella fotografia di interni. "
+  },
+  "contact": {
+    "email": "binisantucci@gmail.com",
+    "instagram": "bini_santucci",
+    "behance": "",
+    "location": "",
+    "copyright": "© Portfolio fotografico.",
+    "phone": "3518842720"
+  },
+  "collections": [
+    {
+      "id": "col-portraits",
+      "name": "Portraits",
+      "description": "Persone, gesti e incontri.",
+      "coverId": "ph-1"
+    },
+    {
+      "id": "col-street",
+      "name": "Street",
+      "description": "Geometrie e atmosfere della città.",
+      "coverId": "ph-6"
+    },
+    {
+      "id": "col-events",
+      "name": "Events",
+      "description": "Eventi, persone e momenti da ricordare.",
+      "coverId": ""
+    },
+    {
+      "id": "col-slideshow",
+      "name": "Slideshow",
+      "description": "Tutte le foto del portfolio.",
+      "coverId": ""
+    }
+  ],
+  "photos": [
+    {
+      "id": "ph-1798485471570-i1bs",
+      "collectionId": "col-events",
+      "src": "foto/004-80.webp",
+      "title": "80",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/005-80-preview.webp",
+      "backdropSrc": "foto/006-80-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485470851-d78w",
+      "collectionId": "col-events",
+      "src": "foto/007-56.webp",
+      "title": "56",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/008-56-preview.webp",
+      "backdropSrc": "foto/009-56-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485470170-9g4v",
+      "collectionId": "col-events",
+      "src": "foto/010-22.webp",
+      "title": "22",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/011-22-preview.webp",
+      "backdropSrc": "foto/012-22-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485469491-3nha",
+      "collectionId": "col-events",
+      "src": "foto/013-12.webp",
+      "title": "12",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/014-12-preview.webp",
+      "backdropSrc": "foto/015-12-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485459093-l7td",
+      "collectionId": "col-street",
+      "src": "foto/016-wly-11.webp",
+      "title": "WLY-11",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/017-wly-11-preview.webp",
+      "backdropSrc": "foto/018-wly-11-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485458517-km3a",
+      "collectionId": "col-street",
+      "src": "foto/019-wly-10.webp",
+      "title": "WLY-10",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/020-wly-10-preview.webp",
+      "backdropSrc": "foto/021-wly-10-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485457997-dctn",
+      "collectionId": "col-street",
+      "src": "foto/022-wly-9.webp",
+      "title": "WLY-9",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/023-wly-9-preview.webp",
+      "backdropSrc": "foto/024-wly-9-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485457425-q9t2",
+      "collectionId": "col-street",
+      "src": "foto/025-wly-8.webp",
+      "title": "WLY-8",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/026-wly-8-preview.webp",
+      "backdropSrc": "foto/027-wly-8-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485456879-ns6o",
+      "collectionId": "col-street",
+      "src": "foto/028-wly-7.webp",
+      "title": "WLY-7",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/029-wly-7-preview.webp",
+      "backdropSrc": "foto/030-wly-7-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485456311-rawo",
+      "collectionId": "col-street",
+      "src": "foto/031-wly-6.webp",
+      "title": "WLY-6",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/032-wly-6-preview.webp",
+      "backdropSrc": "foto/033-wly-6-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485455710-20ko",
+      "collectionId": "col-street",
+      "src": "foto/034-wly-5.webp",
+      "title": "WLY-5",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/035-wly-5-preview.webp",
+      "backdropSrc": "foto/036-wly-5-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485455121-vyku",
+      "collectionId": "col-street",
+      "src": "foto/037-wly-4.webp",
+      "title": "WLY-4",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/038-wly-4-preview.webp",
+      "backdropSrc": "foto/039-wly-4-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485454480-i9hj",
+      "collectionId": "col-street",
+      "src": "foto/040-wly-3.webp",
+      "title": "WLY-3",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/041-wly-3-preview.webp",
+      "backdropSrc": "foto/042-wly-3-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485453898-6nmq",
+      "collectionId": "col-street",
+      "src": "foto/043-wly-2.webp",
+      "title": "WLY-2",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/044-wly-2-preview.webp",
+      "backdropSrc": "foto/045-wly-2-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485453360-2dmy",
+      "collectionId": "col-street",
+      "src": "foto/046-wly-1.webp",
+      "title": "WLY-1",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/047-wly-1-preview.webp",
+      "backdropSrc": "foto/048-wly-1-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485453015-2pny",
+      "collectionId": "col-street",
+      "src": "foto/049-dsc_0493.webp",
+      "title": "DSC_0493",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/050-dsc_0493-preview.webp",
+      "backdropSrc": "foto/051-dsc_0493-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485452642-l86q",
+      "collectionId": "col-street",
+      "src": "foto/052-dsc_0489.webp",
+      "title": "DSC_0489",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/053-dsc_0489-preview.webp",
+      "backdropSrc": "foto/054-dsc_0489-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485452324-b7m8",
+      "collectionId": "col-street",
+      "src": "foto/055-dsc_0487.webp",
+      "title": "DSC_0487",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/056-dsc_0487-preview.webp",
+      "backdropSrc": "foto/057-dsc_0487-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485451964-8oo0",
+      "collectionId": "col-street",
+      "src": "foto/058-dsc_0484.webp",
+      "title": "DSC_0484",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/059-dsc_0484-preview.webp",
+      "backdropSrc": "foto/060-dsc_0484-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485451485-xki5",
+      "collectionId": "col-street",
+      "src": "foto/061-dsc_0442.webp",
+      "title": "DSC_0442",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/062-dsc_0442-preview.webp",
+      "backdropSrc": "foto/063-dsc_0442-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485451005-izpf",
+      "collectionId": "col-street",
+      "src": "foto/064-dsc_0435.webp",
+      "title": "DSC_0435",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/065-dsc_0435-preview.webp",
+      "backdropSrc": "foto/066-dsc_0435-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485450609-xr4m",
+      "collectionId": "col-street",
+      "src": "foto/067-dsc_0428.webp",
+      "title": "DSC_0428",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/068-dsc_0428-preview.webp",
+      "backdropSrc": "foto/069-dsc_0428-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485438414-kwk6",
+      "collectionId": "col-portraits",
+      "src": "foto/070-wly-22.webp",
+      "title": "WLY-22",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/071-wly-22-preview.webp",
+      "backdropSrc": "foto/072-wly-22-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485437925-zu7s",
+      "collectionId": "col-portraits",
+      "src": "foto/073-wly-21.webp",
+      "title": "WLY-21",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/074-wly-21-preview.webp",
+      "backdropSrc": "foto/075-wly-21-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485437260-7pz9",
+      "collectionId": "col-portraits",
+      "src": "foto/076-wly-16.webp",
+      "title": "WLY-16",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/077-wly-16-preview.webp",
+      "backdropSrc": "foto/078-wly-16-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485436779-ullk",
+      "collectionId": "col-portraits",
+      "src": "foto/079-wly-15.webp",
+      "title": "WLY-15",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/080-wly-15-preview.webp",
+      "backdropSrc": "foto/081-wly-15-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485436326-1zcp",
+      "collectionId": "col-portraits",
+      "src": "foto/082-wly-14.webp",
+      "title": "WLY-14",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/083-wly-14-preview.webp",
+      "backdropSrc": "foto/084-wly-14-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485435956-fhpa",
+      "collectionId": "col-portraits",
+      "src": "foto/085-wly-13.webp",
+      "title": "WLY-13",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/086-wly-13-preview.webp",
+      "backdropSrc": "foto/087-wly-13-backdrop.webp"
+    },
+    {
+      "id": "ph-1798485435363-73ak",
+      "collectionId": "col-portraits",
+      "src": "foto/088-wly-12.webp",
+      "title": "WLY-12",
+      "year": "2026",
+      "location": "",
+      "previewSrc": "foto/089-wly-12-preview.webp",
+      "backdropSrc": "foto/090-wly-12-backdrop.webp"
+    }
+  ]
+}
